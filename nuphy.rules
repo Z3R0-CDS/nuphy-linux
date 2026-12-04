@@ -40,8 +40,8 @@
 # NuPhy Air65 V3 Upgrader     -> 072b
 # Slot 001
 # Slot 002
-# Slot 003
-# Slot 004
+# NuPhy Node75 LP ISO         -> 1034
+# NuPhy Node75 LP ISO Upgrader -> 0734
 # Slot 005
 # Slot 006
 # Slot 007
@@ -81,8 +81,8 @@ SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="19f5", ATTR{idPro
 SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="19f5", ATTR{idProduct}=="072b", MODE="0666"
 # Slot 001
 # Slot 002
-# Slot 003
-# Slot 004
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="19f5", ATTR{idProduct}=="1034", MODE="0666"
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="19f5", ATTR{idProduct}=="0734", MODE="0666"
 # Slot 005
 # Slot 006
 # Slot 007
@@ -122,8 +122,8 @@ KERNEL=="hidraw*", ATTRS{idVendor}=="19f5", ATTRS{idProduct}=="102b", MODE="0666
 KERNEL=="hidraw*", ATTRS{idVendor}=="19f5", ATTRS{idProduct}=="072b", MODE="0666"
 # Slot 001
 # Slot 002
-# Slot 003
-# Slot 004
+KERNEL=="hidraw*", ATTRS{idVendor}=="19f5", ATTRS{idProduct}=="1034", MODE="0666"
+KERNEL=="hidraw*", ATTRS{idVendor}=="19f5", ATTRS{idProduct}=="0734", MODE="0666"
 # Slot 005
 # Slot 006
 # Slot 007
